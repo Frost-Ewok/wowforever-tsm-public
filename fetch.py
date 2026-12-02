@@ -23,6 +23,7 @@ from pathlib import Path
 BASE = "https://public-data.tradeskillmaster.com/forever/us"
 SOURCES = {  # folder in the data branch -> file
     "realm/normal-alliance": f"{BASE}/realm/normal-alliance/items.csv",
+    "realm/pvp-alliance": f"{BASE}/realm/pvp-alliance/items.csv",
     "region/us": f"{BASE}/region/items.csv",
 }
 KEEP_DAYS = 30
