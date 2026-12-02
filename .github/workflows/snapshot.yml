@@ -6,6 +6,7 @@ name: TSM public snapshots
 # GitHub starts only some scheduled runs (every 30 minutes gave about 3 runs a
 # day, Nov 15-19, and missed 4 snapshots), hence asking as often as allowed.
 # The repository is public (2026-11-19), so Actions minutes are free.
+# Fork Frost-Ewok/wowforever-tsm-public also saves PvP Alliance (2026-12-02).
 # Snapshots live on the "data" branch, rewritten as one commit each time so the
 # repository only ever holds the last 30 days.
 on:
