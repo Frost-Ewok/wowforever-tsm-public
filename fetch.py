@@ -24,6 +24,7 @@ BASE = "https://public-data.tradeskillmaster.com/forever/us"
 SOURCES = {  # folder in the data branch -> file
     "realm/normal-alliance": f"{BASE}/realm/normal-alliance/items.csv",
     "realm/pvp-alliance": f"{BASE}/realm/pvp-alliance/items.csv",
+    "realm/pvp-horde": f"{BASE}/realm/pvp-horde/items.csv",
     "region/us": f"{BASE}/region/items.csv",
 }
 KEEP_DAYS = 30
